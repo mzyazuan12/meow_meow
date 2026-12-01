@@ -2,6 +2,16 @@
 
 https://github.com/user-attachments/assets/840a9fd3-b2eb-4644-a2f8-64dbb09dc3d1
 
+
+
+https://github.com/user-attachments/assets/fef5223c-2aa4-4dcd-a203-892e17f38c78
+
+
+
+
+
+
+
 # eschaton v4.9(works natively best on mac and may have non trivial bugs in other os systems
 
 Reads the Roblox Last Letter board, tracks accepted words for the current game, and types only the ending after the supplied prefix.
